@@ -16,5 +16,23 @@ namespace SecurityDetail
         {
             InitializeComponent();
         }
+
+        private void btnToContract_Click(object sender, EventArgs e)
+        {
+            frmContract contractForm = new frmContract();
+            contractForm.ShowDialog();
+        }
+
+        private void btnToApplication_Click(object sender, EventArgs e)
+        {
+            frmAppplication applicantForm = new frmApplication();
+            applicantForm.ShowDialog();
+        }
+
+        private void btnToAdmin_Click(object sender, EventArgs e)
+        {
+            frmAdmin adminView = new frmAdmin();
+            adminWindow.ShowDialog();
+        }
     }
 }

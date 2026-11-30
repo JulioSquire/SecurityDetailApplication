@@ -32,7 +32,7 @@
             this.btnToContract = new System.Windows.Forms.Button();
             this.btnToApplication = new System.Windows.Forms.Button();
             this.btnToAdmin = new System.Windows.Forms.Button();
-            this.label1 = new System.Windows.Forms.Label();
+            this.form = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // btnToContract
@@ -45,6 +45,7 @@
             this.btnToContract.TabIndex = 0;
             this.btnToContract.Text = "Make a Contract";
             this.btnToContract.UseVisualStyleBackColor = false;
+            this.btnToContract.Click += new System.EventHandler(this.btnToContract_Click);
             // 
             // btnToApplication
             // 
@@ -56,6 +57,7 @@
             this.btnToApplication.TabIndex = 1;
             this.btnToApplication.Text = "Apply to Join the Organization";
             this.btnToApplication.UseVisualStyleBackColor = false;
+            this.btnToApplication.Click += new System.EventHandler(this.btnToApplication_Click);
             // 
             // btnToAdmin
             // 
@@ -67,18 +69,19 @@
             this.btnToAdmin.TabIndex = 2;
             this.btnToAdmin.Text = "Admin Log-in";
             this.btnToAdmin.UseVisualStyleBackColor = false;
+            this.btnToAdmin.Click += new System.EventHandler(this.btnToAdmin_Click);
             // 
-            // label1
+            // form
             // 
-            this.label1.AutoSize = true;
-            this.label1.BackColor = System.Drawing.Color.CadetBlue;
-            this.label1.Font = new System.Drawing.Font("Yu Gothic Medium", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(89, 54);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(851, 130);
-            this.label1.TabIndex = 3;
-            this.label1.Text = resources.GetString("label1.Text");
-            this.label1.TextAlign = System.Drawing.ContentAlignment.TopCenter;
+            this.form.AutoSize = true;
+            this.form.BackColor = System.Drawing.Color.CadetBlue;
+            this.form.Font = new System.Drawing.Font("Yu Gothic Medium", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.form.Location = new System.Drawing.Point(89, 54);
+            this.form.Name = "form";
+            this.form.Size = new System.Drawing.Size(851, 130);
+            this.form.TabIndex = 3;
+            this.form.Text = resources.GetString("form.Text");
+            this.form.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
             // frmMain
             // 
@@ -86,7 +89,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.SteelBlue;
             this.ClientSize = new System.Drawing.Size(1028, 677);
-            this.Controls.Add(this.label1);
+            this.Controls.Add(this.form);
             this.Controls.Add(this.btnToAdmin);
             this.Controls.Add(this.btnToApplication);
             this.Controls.Add(this.btnToContract);
@@ -102,7 +105,7 @@
         private System.Windows.Forms.Button btnToContract;
         private System.Windows.Forms.Button btnToApplication;
         private System.Windows.Forms.Button btnToAdmin;
-        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label form;
     }
 }
 

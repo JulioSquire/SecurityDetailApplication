@@ -12,9 +12,14 @@ namespace SecurityDetail
 {
     public partial class frmApplication : Form
     {
+        private frmMain firstForm;
         public frmApplication()
         {
             InitializeComponent();
+        }
+        private void frmApplication_Load(object sender, EventArgs e)
+        {
+            firstForm = (frmMain)this.Owner;
         }
     }
 }

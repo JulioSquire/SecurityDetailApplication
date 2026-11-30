@@ -12,9 +12,15 @@ namespace SecurityDetail
 {
     public partial class frmContract : Form
     {
+        private frmMain firstForm;
         public frmContract()
         {
             InitializeComponent();
+        }
+
+        private void frmContract_Load(object sender, EventArgs e)
+        {
+            firstForm = (frmMain)this.Owner;
         }
     }
 }
