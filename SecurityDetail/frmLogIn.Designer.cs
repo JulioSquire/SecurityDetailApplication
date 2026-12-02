@@ -1,6 +1,6 @@
 ﻿namespace SecurityDetail
 {
-    partial class LogIn
+    partial class frmLogIn
     {
         /// <summary>
         /// Required designer variable.
@@ -104,8 +104,9 @@
             this.btnLogIn.TabIndex = 5;
             this.btnLogIn.Text = "Enter";
             this.btnLogIn.UseVisualStyleBackColor = true;
+            this.btnLogIn.Click += new System.EventHandler(this.btnLogIn_Click);
             // 
-            // LogIn
+            // frmLogIn
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -113,7 +114,7 @@
             this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.lblLog);
-            this.Name = "LogIn";
+            this.Name = "frmLogIn";
             this.Text = "LogIn";
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();

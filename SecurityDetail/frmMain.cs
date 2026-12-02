@@ -31,8 +31,8 @@ namespace SecurityDetail
 
         private void btnToAdmin_Click(object sender, EventArgs e)
         {
-            frmAdmin adminView = new frmAdmin();
-            adminView.ShowDialog();
+            frmLogIn adminEnter = new frmLogIn();
+            adminEnter.ShowDialog();
         }
     }
 }
