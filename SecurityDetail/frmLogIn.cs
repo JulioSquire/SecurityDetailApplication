@@ -10,11 +10,17 @@ using System.Windows.Forms;
 
 namespace SecurityDetail
 {
-    public partial class LogIn : Form
+    public partial class frmLogIn : Form
     {
-        public LogIn()
+        public frmLogIn()
         {
             InitializeComponent();
+        }
+
+        private void btnLogIn_Click(object sender, EventArgs e)
+        {
+            frmAdmin adminView = new frmAdmin();
+            adminView.ShowDialog();
         }
     }
 }
