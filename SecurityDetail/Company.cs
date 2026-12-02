@@ -8,10 +8,10 @@ namespace SecurityDetail
 {
     public class Company
     {
-        private String Name;
-        private String Contact;
+        private String compName;
+        private String compContact;
         private String Location;
-        private String Description;
+        private String compDescription;
     }
     internal class Company
     {
