@@ -25,14 +25,14 @@ namespace SecurityDetail
 
         private void btnToApplication_Click(object sender, EventArgs e)
         {
-            frmAppplication applicantForm = new frmApplication();
+            frmApplication applicantForm = new frmApplication();
             applicantForm.ShowDialog();
         }
 
         private void btnToAdmin_Click(object sender, EventArgs e)
         {
             frmAdmin adminView = new frmAdmin();
-            adminWindow.ShowDialog();
+            adminView.ShowDialog();
         }
     }
 }
