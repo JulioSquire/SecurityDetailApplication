@@ -39,7 +39,7 @@
             // 
             this.btnToContract.BackColor = System.Drawing.Color.CadetBlue;
             this.btnToContract.Font = new System.Drawing.Font("Yu Gothic Medium", 10F, System.Drawing.FontStyle.Bold);
-            this.btnToContract.Location = new System.Drawing.Point(412, 342);
+            this.btnToContract.Location = new System.Drawing.Point(476, 342);
             this.btnToContract.Name = "btnToContract";
             this.btnToContract.Size = new System.Drawing.Size(205, 72);
             this.btnToContract.TabIndex = 0;
@@ -51,7 +51,7 @@
             // 
             this.btnToApplication.BackColor = System.Drawing.Color.CadetBlue;
             this.btnToApplication.Font = new System.Drawing.Font("Yu Gothic Medium", 10F, System.Drawing.FontStyle.Bold);
-            this.btnToApplication.Location = new System.Drawing.Point(412, 442);
+            this.btnToApplication.Location = new System.Drawing.Point(476, 469);
             this.btnToApplication.Name = "btnToApplication";
             this.btnToApplication.Size = new System.Drawing.Size(205, 72);
             this.btnToApplication.TabIndex = 1;
@@ -63,7 +63,7 @@
             // 
             this.btnToAdmin.BackColor = System.Drawing.Color.CadetBlue;
             this.btnToAdmin.Font = new System.Drawing.Font("Yu Gothic Medium", 10F, System.Drawing.FontStyle.Bold);
-            this.btnToAdmin.Location = new System.Drawing.Point(412, 542);
+            this.btnToAdmin.Location = new System.Drawing.Point(476, 596);
             this.btnToAdmin.Name = "btnToAdmin";
             this.btnToAdmin.Size = new System.Drawing.Size(205, 72);
             this.btnToAdmin.TabIndex = 2;
@@ -76,7 +76,7 @@
             this.form.AutoSize = true;
             this.form.BackColor = System.Drawing.Color.CadetBlue;
             this.form.Font = new System.Drawing.Font("Yu Gothic Medium", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.form.Location = new System.Drawing.Point(89, 54);
+            this.form.Location = new System.Drawing.Point(153, 54);
             this.form.Name = "form";
             this.form.Size = new System.Drawing.Size(851, 130);
             this.form.TabIndex = 3;
@@ -88,7 +88,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.SteelBlue;
-            this.ClientSize = new System.Drawing.Size(1028, 677);
+            this.ClientSize = new System.Drawing.Size(1157, 765);
             this.Controls.Add(this.form);
             this.Controls.Add(this.btnToAdmin);
             this.Controls.Add(this.btnToApplication);
