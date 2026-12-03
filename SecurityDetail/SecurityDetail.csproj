@@ -137,6 +137,9 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
+    <Content Include="Applications.accdb">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
     <Content Include="SecurityPersonnel.accdb">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
