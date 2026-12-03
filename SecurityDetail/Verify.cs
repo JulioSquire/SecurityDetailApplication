@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Windows.Forms;
 
 namespace SecurityDetail
 {
@@ -16,6 +17,24 @@ namespace SecurityDetail
         {
             InitializeComponent();
         }
+
+        private void Authenticize()
+        {
+            if (txtAuthCode.Text == ExpectedAdmin)
+            {
+                this.DialogResult = DialogResult.OK;
+                this.Close();
+            } else if (txtAuthCode.Text == ExpectedClient)
+            {
+                this.DialogResult = DialogResult.OK;
+                this.Close();
+            } else if (txtAuthCode.Text == ExpectedPersonnel)
+            {
+                this.DialogResult = DialogResult.OK;
+                this.Close();
+            }
+        }
+
 
     }
     internal class Verify

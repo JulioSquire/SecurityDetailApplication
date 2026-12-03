@@ -16,7 +16,7 @@ namespace SecurityDetail
         private List<String> Characteristics;
         private List<String> Skills;
     }
-    internal class Peersonnel
+    internal class Personnel
     {
     }
 }
