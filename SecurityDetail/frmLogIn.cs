@@ -19,8 +19,8 @@ namespace SecurityDetail
 
         private void btnLogIn_Click(object sender, EventArgs e)
         {
-            frmAdmin adminView = new frmAdmin();
-            adminView.ShowDialog();
+            frmVerification verifyLogIn = new frmVerification();
+            verifyLogIn.ShowDialog();
         }
     }
 }

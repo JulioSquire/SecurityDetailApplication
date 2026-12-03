@@ -10,7 +10,7 @@ namespace SecurityDetail
     {
         private String compName;
         private String compContact;
-        private String Location;
+        private String compLocation;
         private String compDescription;
     }
     internal class Company

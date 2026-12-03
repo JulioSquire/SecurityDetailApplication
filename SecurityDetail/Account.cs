@@ -17,5 +17,6 @@ namespace SecurityDetail
 
     internal class Account
     {
+
     }
 }
