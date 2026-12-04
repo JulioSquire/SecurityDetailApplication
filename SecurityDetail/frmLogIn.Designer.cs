@@ -115,7 +115,7 @@
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.lblLog);
             this.Name = "frmLogIn";
-            this.Text = "LogIn";
+            this.Text = "Admin Panel - Log In";
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
             this.ResumeLayout(false);

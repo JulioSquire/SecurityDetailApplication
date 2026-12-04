@@ -36,7 +36,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(670, 802);
             this.Name = "frmSummary";
-            this.Text = "frmSummary";
+            this.Text = "Sentry Security - Contract Summary";
             this.ResumeLayout(false);
 
         }

@@ -46,12 +46,12 @@
             this.label10 = new System.Windows.Forms.Label();
             this.cboBodyType = new System.Windows.Forms.ComboBox();
             this.gboAppSkills = new System.Windows.Forms.GroupBox();
-            this.cboArmed = new System.Windows.Forms.CheckBox();
-            this.cboUnarmed = new System.Windows.Forms.CheckBox();
-            this.cboTransport = new System.Windows.Forms.CheckBox();
-            this.cboMed = new System.Windows.Forms.CheckBox();
-            this.cboCyber = new System.Windows.Forms.CheckBox();
             this.cboSurv = new System.Windows.Forms.CheckBox();
+            this.cboCyber = new System.Windows.Forms.CheckBox();
+            this.cboMed = new System.Windows.Forms.CheckBox();
+            this.cboTransport = new System.Windows.Forms.CheckBox();
+            this.cboUnarmed = new System.Windows.Forms.CheckBox();
+            this.cboArmed = new System.Windows.Forms.CheckBox();
             this.btnSubmitApp = new System.Windows.Forms.Button();
             this.gboAppSkills.SuspendLayout();
             this.SuspendLayout();
@@ -246,45 +246,15 @@
             this.gboAppSkills.TabIndex = 36;
             this.gboAppSkills.TabStop = false;
             // 
-            // cboArmed
+            // cboSurv
             // 
-            this.cboArmed.AutoSize = true;
-            this.cboArmed.Location = new System.Drawing.Point(6, 25);
-            this.cboArmed.Name = "cboArmed";
-            this.cboArmed.Size = new System.Drawing.Size(142, 24);
-            this.cboArmed.TabIndex = 0;
-            this.cboArmed.Text = "Armed Combat";
-            this.cboArmed.UseVisualStyleBackColor = true;
-            // 
-            // cboUnarmed
-            // 
-            this.cboUnarmed.AutoSize = true;
-            this.cboUnarmed.Location = new System.Drawing.Point(156, 25);
-            this.cboUnarmed.Name = "cboUnarmed";
-            this.cboUnarmed.Size = new System.Drawing.Size(161, 24);
-            this.cboUnarmed.TabIndex = 1;
-            this.cboUnarmed.Text = "Unarmed Combat";
-            this.cboUnarmed.UseVisualStyleBackColor = true;
-            // 
-            // cboTransport
-            // 
-            this.cboTransport.AutoSize = true;
-            this.cboTransport.Location = new System.Drawing.Point(314, 25);
-            this.cboTransport.Name = "cboTransport";
-            this.cboTransport.Size = new System.Drawing.Size(138, 24);
-            this.cboTransport.TabIndex = 2;
-            this.cboTransport.Text = "Transportation";
-            this.cboTransport.UseVisualStyleBackColor = true;
-            // 
-            // cboMed
-            // 
-            this.cboMed.AutoSize = true;
-            this.cboMed.Location = new System.Drawing.Point(6, 68);
-            this.cboMed.Name = "cboMed";
-            this.cboMed.Size = new System.Drawing.Size(89, 24);
-            this.cboMed.TabIndex = 3;
-            this.cboMed.Text = "Medical";
-            this.cboMed.UseVisualStyleBackColor = true;
+            this.cboSurv.AutoSize = true;
+            this.cboSurv.Location = new System.Drawing.Point(314, 68);
+            this.cboSurv.Name = "cboSurv";
+            this.cboSurv.Size = new System.Drawing.Size(120, 24);
+            this.cboSurv.TabIndex = 7;
+            this.cboSurv.Text = "Surveillance";
+            this.cboSurv.UseVisualStyleBackColor = true;
             // 
             // cboCyber
             // 
@@ -296,15 +266,45 @@
             this.cboCyber.Text = "Cybersecurity";
             this.cboCyber.UseVisualStyleBackColor = true;
             // 
-            // cboSurv
+            // cboMed
             // 
-            this.cboSurv.AutoSize = true;
-            this.cboSurv.Location = new System.Drawing.Point(314, 68);
-            this.cboSurv.Name = "cboSurv";
-            this.cboSurv.Size = new System.Drawing.Size(120, 24);
-            this.cboSurv.TabIndex = 7;
-            this.cboSurv.Text = "Surveillance";
-            this.cboSurv.UseVisualStyleBackColor = true;
+            this.cboMed.AutoSize = true;
+            this.cboMed.Location = new System.Drawing.Point(6, 68);
+            this.cboMed.Name = "cboMed";
+            this.cboMed.Size = new System.Drawing.Size(89, 24);
+            this.cboMed.TabIndex = 3;
+            this.cboMed.Text = "Medical";
+            this.cboMed.UseVisualStyleBackColor = true;
+            // 
+            // cboTransport
+            // 
+            this.cboTransport.AutoSize = true;
+            this.cboTransport.Location = new System.Drawing.Point(314, 25);
+            this.cboTransport.Name = "cboTransport";
+            this.cboTransport.Size = new System.Drawing.Size(138, 24);
+            this.cboTransport.TabIndex = 2;
+            this.cboTransport.Text = "Transportation";
+            this.cboTransport.UseVisualStyleBackColor = true;
+            // 
+            // cboUnarmed
+            // 
+            this.cboUnarmed.AutoSize = true;
+            this.cboUnarmed.Location = new System.Drawing.Point(156, 25);
+            this.cboUnarmed.Name = "cboUnarmed";
+            this.cboUnarmed.Size = new System.Drawing.Size(161, 24);
+            this.cboUnarmed.TabIndex = 1;
+            this.cboUnarmed.Text = "Unarmed Combat";
+            this.cboUnarmed.UseVisualStyleBackColor = true;
+            // 
+            // cboArmed
+            // 
+            this.cboArmed.AutoSize = true;
+            this.cboArmed.Location = new System.Drawing.Point(6, 25);
+            this.cboArmed.Name = "cboArmed";
+            this.cboArmed.Size = new System.Drawing.Size(142, 24);
+            this.cboArmed.TabIndex = 0;
+            this.cboArmed.Text = "Armed Combat";
+            this.cboArmed.UseVisualStyleBackColor = true;
             // 
             // btnSubmitApp
             // 
@@ -343,7 +343,7 @@
             this.Controls.Add(this.label1);
             this.Controls.Add(this.txtAppName);
             this.Name = "frmApplication";
-            this.Text = "Personnel Application Form";
+            this.Text = "Sentry Security - Personnel Application Form";
             this.gboAppSkills.ResumeLayout(false);
             this.gboAppSkills.PerformLayout();
             this.ResumeLayout(false);

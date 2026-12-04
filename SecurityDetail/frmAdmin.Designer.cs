@@ -28,43 +28,62 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.panel1 = new System.Windows.Forms.Panel();
-            this.panel2 = new System.Windows.Forms.Panel();
+            this.btnToApps = new System.Windows.Forms.Button();
+            this.btnToContracts = new System.Windows.Forms.Button();
+            this.btnToPersonnelDB = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
-            // panel1
+            // btnToApps
             // 
-            this.panel1.BackColor = System.Drawing.Color.CadetBlue;
-            this.panel1.Location = new System.Drawing.Point(27, 39);
-            this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(734, 674);
-            this.panel1.TabIndex = 0;
+            this.btnToApps.BackColor = System.Drawing.Color.CadetBlue;
+            this.btnToApps.Font = new System.Drawing.Font("Yu Gothic Medium", 10F, System.Drawing.FontStyle.Bold);
+            this.btnToApps.Location = new System.Drawing.Point(205, 117);
+            this.btnToApps.Name = "btnToApps";
+            this.btnToApps.Size = new System.Drawing.Size(242, 72);
+            this.btnToApps.TabIndex = 12;
+            this.btnToApps.Text = "View Current Applications";
+            this.btnToApps.UseVisualStyleBackColor = false;
             // 
-            // panel2
+            // btnToContracts
             // 
-            this.panel2.BackColor = System.Drawing.Color.CadetBlue;
-            this.panel2.Location = new System.Drawing.Point(866, 39);
-            this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(734, 674);
-            this.panel2.TabIndex = 1;
+            this.btnToContracts.BackColor = System.Drawing.Color.CadetBlue;
+            this.btnToContracts.Font = new System.Drawing.Font("Yu Gothic Medium", 10F, System.Drawing.FontStyle.Bold);
+            this.btnToContracts.Location = new System.Drawing.Point(205, 220);
+            this.btnToContracts.Name = "btnToContracts";
+            this.btnToContracts.Size = new System.Drawing.Size(242, 72);
+            this.btnToContracts.TabIndex = 13;
+            this.btnToContracts.Text = "View Current Contracts";
+            this.btnToContracts.UseVisualStyleBackColor = false;
+            // 
+            // btnToPersonnelDB
+            // 
+            this.btnToPersonnelDB.BackColor = System.Drawing.Color.CadetBlue;
+            this.btnToPersonnelDB.Font = new System.Drawing.Font("Yu Gothic Medium", 10F, System.Drawing.FontStyle.Bold);
+            this.btnToPersonnelDB.Location = new System.Drawing.Point(205, 323);
+            this.btnToPersonnelDB.Name = "btnToPersonnelDB";
+            this.btnToPersonnelDB.Size = new System.Drawing.Size(242, 72);
+            this.btnToPersonnelDB.TabIndex = 14;
+            this.btnToPersonnelDB.Text = "View Current Personnel";
+            this.btnToPersonnelDB.UseVisualStyleBackColor = false;
             // 
             // frmAdmin
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.SteelBlue;
-            this.ClientSize = new System.Drawing.Size(1625, 849);
-            this.Controls.Add(this.panel2);
-            this.Controls.Add(this.panel1);
+            this.ClientSize = new System.Drawing.Size(652, 547);
+            this.Controls.Add(this.btnToPersonnelDB);
+            this.Controls.Add(this.btnToContracts);
+            this.Controls.Add(this.btnToApps);
             this.Name = "frmAdmin";
-            this.Text = "Admin Panel";
+            this.Text = "Sentry Security - Admin Panel";
             this.ResumeLayout(false);
 
         }
 
         #endregion
-
-        private System.Windows.Forms.Panel panel1;
-        private System.Windows.Forms.Panel panel2;
+        private System.Windows.Forms.Button btnToApps;
+        private System.Windows.Forms.Button btnToContracts;
+        private System.Windows.Forms.Button btnToPersonnelDB;
     }
 }

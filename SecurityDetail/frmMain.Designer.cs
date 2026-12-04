@@ -39,9 +39,9 @@
             // 
             this.btnToContract.BackColor = System.Drawing.Color.CadetBlue;
             this.btnToContract.Font = new System.Drawing.Font("Yu Gothic Medium", 10F, System.Drawing.FontStyle.Bold);
-            this.btnToContract.Location = new System.Drawing.Point(476, 342);
+            this.btnToContract.Location = new System.Drawing.Point(479, 329);
             this.btnToContract.Name = "btnToContract";
-            this.btnToContract.Size = new System.Drawing.Size(205, 72);
+            this.btnToContract.Size = new System.Drawing.Size(233, 93);
             this.btnToContract.TabIndex = 0;
             this.btnToContract.Text = "Make a Contract";
             this.btnToContract.UseVisualStyleBackColor = false;
@@ -51,9 +51,9 @@
             // 
             this.btnToApplication.BackColor = System.Drawing.Color.CadetBlue;
             this.btnToApplication.Font = new System.Drawing.Font("Yu Gothic Medium", 10F, System.Drawing.FontStyle.Bold);
-            this.btnToApplication.Location = new System.Drawing.Point(476, 469);
+            this.btnToApplication.Location = new System.Drawing.Point(479, 462);
             this.btnToApplication.Name = "btnToApplication";
-            this.btnToApplication.Size = new System.Drawing.Size(205, 72);
+            this.btnToApplication.Size = new System.Drawing.Size(233, 93);
             this.btnToApplication.TabIndex = 1;
             this.btnToApplication.Text = "Apply to Join the Organization";
             this.btnToApplication.UseVisualStyleBackColor = false;
@@ -63,9 +63,9 @@
             // 
             this.btnToAdmin.BackColor = System.Drawing.Color.CadetBlue;
             this.btnToAdmin.Font = new System.Drawing.Font("Yu Gothic Medium", 10F, System.Drawing.FontStyle.Bold);
-            this.btnToAdmin.Location = new System.Drawing.Point(476, 596);
+            this.btnToAdmin.Location = new System.Drawing.Point(479, 595);
             this.btnToAdmin.Name = "btnToAdmin";
-            this.btnToAdmin.Size = new System.Drawing.Size(205, 72);
+            this.btnToAdmin.Size = new System.Drawing.Size(233, 93);
             this.btnToAdmin.TabIndex = 2;
             this.btnToAdmin.Text = "Admin Log-in";
             this.btnToAdmin.UseVisualStyleBackColor = false;
@@ -88,13 +88,13 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.SteelBlue;
-            this.ClientSize = new System.Drawing.Size(1157, 765);
+            this.ClientSize = new System.Drawing.Size(1249, 765);
             this.Controls.Add(this.form);
             this.Controls.Add(this.btnToAdmin);
             this.Controls.Add(this.btnToApplication);
             this.Controls.Add(this.btnToContract);
             this.Name = "frmMain";
-            this.Text = "Main Menu";
+            this.Text = "Sentry Security - Welcome!";
             this.ResumeLayout(false);
             this.PerformLayout();
 

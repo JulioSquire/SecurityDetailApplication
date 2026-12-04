@@ -133,7 +133,7 @@
             this.Controls.Add(this.txtContractName);
             this.Controls.Add(this.LblContractInst);
             this.Name = "frmContract";
-            this.Text = "frmContract";
+            this.Text = "Sentry Security - Creating a Contract";
             this.ResumeLayout(false);
             this.PerformLayout();
 
