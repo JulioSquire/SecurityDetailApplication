@@ -1,6 +1,6 @@
 ﻿namespace SecurityDetail
 {
-    partial class frmApplicationAdminView
+    partial class frmAppsAdminView
     {
         /// <summary>
         /// Required designer variable.
@@ -30,12 +30,12 @@
         {
             this.SuspendLayout();
             // 
-            // frmApplicationAdminView
+            // frmAppsAdminView
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(881, 661);
-            this.Name = "frmApplicationAdminView";
+            this.Name = "frmAppsAdminView";
             this.Text = "Admin Panel - Personnel Applications";
             this.ResumeLayout(false);
 

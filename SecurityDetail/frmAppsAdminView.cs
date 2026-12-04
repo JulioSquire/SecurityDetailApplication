@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace SecurityDetail
 {
-    public partial class frmApplicationAdminView : Form
+    public partial class frmAppsAdminView : Form
     {
-        public frmApplicationAdminView()
+        public frmAppsAdminView()
         {
             InitializeComponent();
         }

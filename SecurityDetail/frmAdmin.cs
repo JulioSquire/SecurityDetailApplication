@@ -22,5 +22,23 @@ namespace SecurityDetail
         {
             firstForm = (frmMain)this.Owner;
         }
+
+        private void btnToApps_Click(object sender, EventArgs e)
+        {
+            frmAppsAdminView appsAdminView = new frmAppsAdminView();
+            appsAdminView.ShowDialog();
+        }
+
+        private void btnToContracts_Click(object sender, EventArgs e)
+        {
+            frmContractAdminView contractsAdminView = new frmContractAdminView();
+            contractsAdminView.ShowDialog();
+        }
+
+        private void btnToPersonnelDB_Click(object sender, EventArgs e)
+        {
+            frmPersonnelAdminView personnelAdminView = new frmPersonnelAdminView();
+            personnelAdminView.ShowDialog();
+        }
     }
 }

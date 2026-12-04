@@ -53,11 +53,11 @@
     <Compile Include="frmContractAdminView.Designer.cs">
       <DependentUpon>frmContractAdminView.cs</DependentUpon>
     </Compile>
-    <Compile Include="frmApplicationAdminView.cs">
+    <Compile Include="frmAppsAdminView.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frmApplicationAdminView.Designer.cs">
-      <DependentUpon>frmApplicationAdminView.cs</DependentUpon>
+    <Compile Include="frmAppsAdminView.Designer.cs">
+      <DependentUpon>frmAppsAdminView.cs</DependentUpon>
     </Compile>
     <Compile Include="frmAdmin.cs">
       <SubType>Form</SubType>
@@ -95,19 +95,19 @@
     <Compile Include="frmLogIn.Designer.cs">
       <DependentUpon>frmLogIn.cs</DependentUpon>
     </Compile>
-    <Compile Include="PersonnelAdminView.cs">
+    <Compile Include="frmPersonnelAdminView.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="PersonnelAdminView.Designer.cs">
-      <DependentUpon>PersonnelAdminView.cs</DependentUpon>
+    <Compile Include="frmPersonnelAdminView.Designer.cs">
+      <DependentUpon>frmPersonnelAdminView.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="frmContractAdminView.resx">
       <DependentUpon>frmContractAdminView.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="frmApplicationAdminView.resx">
-      <DependentUpon>frmApplicationAdminView.cs</DependentUpon>
+    <EmbeddedResource Include="frmAppsAdminView.resx">
+      <DependentUpon>frmAppsAdminView.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmAdmin.resx">
       <DependentUpon>frmAdmin.cs</DependentUpon>
@@ -127,8 +127,8 @@
     <EmbeddedResource Include="frmLogIn.resx">
       <DependentUpon>frmLogIn.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="PersonnelAdminView.resx">
-      <DependentUpon>PersonnelAdminView.cs</DependentUpon>
+    <EmbeddedResource Include="frmPersonnelAdminView.resx">
+      <DependentUpon>frmPersonnelAdminView.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>

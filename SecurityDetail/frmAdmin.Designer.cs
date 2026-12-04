@@ -43,6 +43,7 @@
             this.btnToApps.TabIndex = 12;
             this.btnToApps.Text = "View Current Applications";
             this.btnToApps.UseVisualStyleBackColor = false;
+            this.btnToApps.Click += new System.EventHandler(this.btnToApps_Click);
             // 
             // btnToContracts
             // 
@@ -54,6 +55,7 @@
             this.btnToContracts.TabIndex = 13;
             this.btnToContracts.Text = "View Current Contracts";
             this.btnToContracts.UseVisualStyleBackColor = false;
+            this.btnToContracts.Click += new System.EventHandler(this.btnToContracts_Click);
             // 
             // btnToPersonnelDB
             // 
@@ -65,6 +67,7 @@
             this.btnToPersonnelDB.TabIndex = 14;
             this.btnToPersonnelDB.Text = "View Current Personnel";
             this.btnToPersonnelDB.UseVisualStyleBackColor = false;
+            this.btnToPersonnelDB.Click += new System.EventHandler(this.btnToPersonnelDB_Click);
             // 
             // frmAdmin
             // 
