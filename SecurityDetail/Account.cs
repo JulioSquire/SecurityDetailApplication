@@ -41,5 +41,19 @@ namespace SecurityDetail
             get { return this.role;  } 
             set { this.role = value; }
         }
+
+        public static class RoleCodesSend
+        {
+            public static string AssignCodes(this RoleCodes status) => status switch
+            {
+                RoleCodes.Admin => "01013",
+                RoleCodes.Client => "28745",
+                RoleCodes.Personnel => "681916",
+                _ => status.ToString()
+            };
+
+
+        }
+    }
     }
 }
