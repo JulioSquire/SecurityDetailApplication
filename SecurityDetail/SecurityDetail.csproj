@@ -69,6 +69,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Account.cs" />
+    <Compile Include="Applicant.cs" />
     <Compile Include="Company.cs" />
     <Compile Include="frmContractAdminView.cs">
       <SubType>Form</SubType>
@@ -132,6 +133,7 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SDManager.cs" />
     <Compile Include="VerifyForm.cs" />
     <EmbeddedResource Include="frmContractAdminView.resx">
       <DependentUpon>frmContractAdminView.cs</DependentUpon>
