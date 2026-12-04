@@ -16,5 +16,12 @@ namespace SecurityDetail
         {
             InitializeComponent();
         }
+
+        private void frmAppsAdminView_Load(object sender, EventArgs e)
+        {
+            // TODO: This line of code loads data into the 'applicationsDataSet.ApplicantDetails' table. You can move, or remove it, as needed.
+            this.applicantDetailsTableAdapter.Fill(this.applicationsDataSet.ApplicantDetails);
+
+        }
     }
 }

@@ -70,6 +70,11 @@
   <ItemGroup>
     <Compile Include="Account.cs" />
     <Compile Include="Applicant.cs" />
+    <Compile Include="ApplicationsDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ApplicationsDataSet.xsd</DependentUpon>
+    </Compile>
     <Compile Include="Company.cs" />
     <Compile Include="frmContractAdminView.cs">
       <SubType>Form</SubType>
@@ -135,7 +140,6 @@
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="SDManager.cs" />
-    <Compile Include="VerifyForm.cs" />
     <EmbeddedResource Include="frmContractAdminView.resx">
       <DependentUpon>frmContractAdminView.cs</DependentUpon>
     </EmbeddedResource>
@@ -175,6 +179,17 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <None Include="ApplicationsDataSet.xsc">
+      <DependentUpon>ApplicationsDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="ApplicationsDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>ApplicationsDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="ApplicationsDataSet.xss">
+      <DependentUpon>ApplicationsDataSet.xsd</DependentUpon>
+    </None>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>

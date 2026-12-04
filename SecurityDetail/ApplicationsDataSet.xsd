@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="ApplicationsDataSet" targetNamespace="http://tempuri.org/ApplicationsDataSet.xsd" xmlns:mstns="http://tempuri.org/ApplicationsDataSet.xsd" xmlns="http://tempuri.org/ApplicationsDataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="ApplicationsConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="ApplicationsConnectionString (Settings)" PropertyReference="ApplicationSettings.SecurityDetail.Properties.Settings.GlobalReference.Default.ApplicationsConnectionString" Provider="System.Data.OleDb" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="ApplicantDetailsTableAdapter" GeneratorDataComponentClassName="ApplicantDetailsTableAdapter" Name="ApplicantDetails" UserDataComponentName="ApplicantDetailsTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="ApplicationsConnectionString (Settings)" DbObjectName="ApplicantDetails" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT [Applicant ID#], FullName, Age, HeightCM, WeightLB, BodyType, RelevantSkills, YearsOfExperience, Affiliations FROM ApplicantDetails</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings />
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="ApplicationsDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_UserDSName="ApplicationsDataSet" msprop:Generator_DataSetName="ApplicationsDataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="ApplicantDetails" msprop:Generator_RowEvHandlerName="ApplicantDetailsRowChangeEventHandler" msprop:Generator_RowDeletedName="ApplicantDetailsRowDeleted" msprop:Generator_RowDeletingName="ApplicantDetailsRowDeleting" msprop:Generator_RowEvArgName="ApplicantDetailsRowChangeEvent" msprop:Generator_TablePropName="ApplicantDetails" msprop:Generator_RowChangedName="ApplicantDetailsRowChanged" msprop:Generator_RowChangingName="ApplicantDetailsRowChanging" msprop:Generator_TableClassName="ApplicantDetailsDataTable" msprop:Generator_RowClassName="ApplicantDetailsRow" msprop:Generator_TableVarName="tableApplicantDetails" msprop:Generator_UserTableName="ApplicantDetails">
+          <xs:complexType>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

@@ -12,6 +12,7 @@ namespace SecurityDetail
 {
     public partial class frmMain : Form
     {
+        public SDManager AppSystem { get; private set; } = new SDManager();
         public frmMain()
         {
             InitializeComponent();

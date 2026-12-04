@@ -25,72 +25,62 @@ namespace SecurityDetail
 
         private void btnSubmitApp_Click(object sender, EventArgs e)
         {
-            // 1. Validate required text and combo inputs
-            if (string.IsNullOrWhiteSpace(txtAppName.Text) || cboBodyType.SelectedIndex == -1)
-            {
-                MessageBox.Show("Please enter a Full Name and select a Body Type.", "Missing Information", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                return;
-            }
-
-            // 2. Parse numeric fields safely
+            // 1. Validate required fields
             if (!int.TryParse(txtAppAge.Text.Trim(), out int age) ||
-                !double.TryParse(txtAppHeight.Text.Trim(), out double heightCm) ||
-                !double.TryParse(txtAppWeight.Text.Trim(), out double weightLb) ||
-                !int.TryParse(txtYears.Text.Trim(), out int yearsExp))
+          !double.TryParse(txtAppHeight.Text.Trim(), out double heightCm) ||
+          !double.TryParse(txtAppWeight.Text.Trim(), out double weightLb) ||
+          !int.TryParse(txtYears.Text.Trim(), out int yearsExp))
             {
                 MessageBox.Show("Age, Height, Weight, and Years of Experience must be valid numbers.", "Invalid Number", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
-            // 3. Collect all checked CheckBoxes inside gboAppSkills into a comma-separated string
+            // 3. Collect all checked CheckBoxes inside gboAppSkills into a string
             var checkedSkills = gboAppSkills.Controls
-                .OfType<CheckBox>()
-                .Where(cb => cb.Checked)
-                .Select(cb => cb.Text);
+          .OfType<CheckBox>()
+          .Where(cb => cb.Checked)
+          .Select(cb => cb.Text);
             string relevantSkills = string.Join(", ", checkedSkills);
 
-            // 4. Handle optional Affiliations (store DBNull.Value if left blank)
-            string affiliations = txtAffiliation.Text.Trim();
-            object affiliationsParam = string.IsNullOrEmpty(affiliations) ? (object)DBNull.Value : affiliations;
+            Applicant newApplicant = new Applicant(
+              txtAppName.Text.Trim(),
+              age,
+              heightCm,
+              weightLb,
+              cboBodyType.Text,
+              relevantSkills,
+              yearsExp,
+              txtAffiliation.Text.Trim()
+            );
 
-            // 5. Connection string (assumes Applications.accdb is in your bin\Debug or bin\x64\Debug folder)
-            string connString = @"Provider=Microsoft.ACE.OLEDB.16.0;Data Source=Applications.accdb;";
-
-            // Notice [Personnel ID#] is omitted because Access AutoNumber generates it automatically.
-            // Brackets are required around column names with spaces or symbols (#, (, )).
-            string sql = @"INSERT INTO ApplicantDetails 
-                   ([FullName], [Age], [HeightCM], [WeightLB], [BodyType], [RelevantSkills], [YearsOfExperience], [Affiliations]) 
-                   VALUES (?, ?, ?, ?, ?, ?, ?, ?)";
-
-            try
+            if (firstForm.AppSystem.AddApplicant(newApplicant, out string errorMessage))
             {
-                using (OleDbConnection conn = new OleDbConnection(connString))
-                using (OleDbCommand cmd = new OleDbCommand(sql, conn))
-                {
-                    // Parameters MUST match the exact order of the columns above
-                    cmd.Parameters.AddWithValue("@FullName", txtAppName.Text.Trim());
-                    cmd.Parameters.AddWithValue("@Age", age);
-                    cmd.Parameters.AddWithValue("@Height", heightCm);
-                    cmd.Parameters.AddWithValue("@Weight", weightLb);
-                    cmd.Parameters.AddWithValue("@BodyType", cboBodyType.Text);
-                    cmd.Parameters.AddWithValue("@RelevantSkills", relevantSkills);
-                    cmd.Parameters.AddWithValue("@YearsExp", yearsExp);
-                    cmd.Parameters.AddWithValue("@Affiliations", affiliationsParam);
-
-                    conn.Open();
-                    int rowsAffected = cmd.ExecuteNonQuery();
-
-                    if (rowsAffected > 0)
-                    {
-                        MessageBox.Show("Personnel record added successfully!", "Saved", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                        //ClearForm();
-                    }
-                }
+                MessageBox.Show("Personnel record added successfully!", "Saved", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                ClearForm();
             }
-            catch (Exception ex)
+            else
             {
-                MessageBox.Show("Error saving record: " + ex.Message, "Database Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(errorMessage, "Error Saving Record", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
+
+        }
+
+        private void ClearForm()
+        {
+            txtAppName.Clear();
+            txtAppAge.Clear();
+            txtAppHeight.Clear();
+            txtAppWeight.Clear();
+            cboBodyType.SelectedIndex = -1;
+            txtYears.Clear();
+            txtAffiliation.Clear();
+
+            foreach (CheckBox cb in gboAppSkills.Controls.OfType<CheckBox>())
+            {
+                cb.Checked = false;
+            }
+
+            txtAppName.Focus();
         }
     }
 }
