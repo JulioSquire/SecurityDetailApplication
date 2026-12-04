@@ -28,34 +28,34 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.btnToApps = new System.Windows.Forms.Button();
-            this.btnToContracts = new System.Windows.Forms.Button();
+            this.btnToAppsAV = new System.Windows.Forms.Button();
+            this.btnToContractsAV = new System.Windows.Forms.Button();
             this.btnToPersonnelDB = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
-            // btnToApps
+            // btnToAppsAV
             // 
-            this.btnToApps.BackColor = System.Drawing.Color.CadetBlue;
-            this.btnToApps.Font = new System.Drawing.Font("Yu Gothic Medium", 10F, System.Drawing.FontStyle.Bold);
-            this.btnToApps.Location = new System.Drawing.Point(205, 117);
-            this.btnToApps.Name = "btnToApps";
-            this.btnToApps.Size = new System.Drawing.Size(242, 72);
-            this.btnToApps.TabIndex = 12;
-            this.btnToApps.Text = "View Current Applications";
-            this.btnToApps.UseVisualStyleBackColor = false;
-            this.btnToApps.Click += new System.EventHandler(this.btnToApps_Click);
+            this.btnToAppsAV.BackColor = System.Drawing.Color.CadetBlue;
+            this.btnToAppsAV.Font = new System.Drawing.Font("Yu Gothic Medium", 10F, System.Drawing.FontStyle.Bold);
+            this.btnToAppsAV.Location = new System.Drawing.Point(205, 117);
+            this.btnToAppsAV.Name = "btnToAppsAV";
+            this.btnToAppsAV.Size = new System.Drawing.Size(242, 72);
+            this.btnToAppsAV.TabIndex = 12;
+            this.btnToAppsAV.Text = "View Current Applications";
+            this.btnToAppsAV.UseVisualStyleBackColor = false;
+            this.btnToAppsAV.Click += new System.EventHandler(this.btnToAppsAV_Click);
             // 
-            // btnToContracts
+            // btnToContractsAV
             // 
-            this.btnToContracts.BackColor = System.Drawing.Color.CadetBlue;
-            this.btnToContracts.Font = new System.Drawing.Font("Yu Gothic Medium", 10F, System.Drawing.FontStyle.Bold);
-            this.btnToContracts.Location = new System.Drawing.Point(205, 220);
-            this.btnToContracts.Name = "btnToContracts";
-            this.btnToContracts.Size = new System.Drawing.Size(242, 72);
-            this.btnToContracts.TabIndex = 13;
-            this.btnToContracts.Text = "View Current Contracts";
-            this.btnToContracts.UseVisualStyleBackColor = false;
-            this.btnToContracts.Click += new System.EventHandler(this.btnToContracts_Click);
+            this.btnToContractsAV.BackColor = System.Drawing.Color.CadetBlue;
+            this.btnToContractsAV.Font = new System.Drawing.Font("Yu Gothic Medium", 10F, System.Drawing.FontStyle.Bold);
+            this.btnToContractsAV.Location = new System.Drawing.Point(205, 220);
+            this.btnToContractsAV.Name = "btnToContractsAV";
+            this.btnToContractsAV.Size = new System.Drawing.Size(242, 72);
+            this.btnToContractsAV.TabIndex = 13;
+            this.btnToContractsAV.Text = "View Current Contracts";
+            this.btnToContractsAV.UseVisualStyleBackColor = false;
+            this.btnToContractsAV.Click += new System.EventHandler(this.btnToContractsAV_Click);
             // 
             // btnToPersonnelDB
             // 
@@ -76,8 +76,8 @@
             this.BackColor = System.Drawing.Color.SteelBlue;
             this.ClientSize = new System.Drawing.Size(652, 547);
             this.Controls.Add(this.btnToPersonnelDB);
-            this.Controls.Add(this.btnToContracts);
-            this.Controls.Add(this.btnToApps);
+            this.Controls.Add(this.btnToContractsAV);
+            this.Controls.Add(this.btnToAppsAV);
             this.Name = "frmAdmin";
             this.Text = "Sentry Security - Admin Panel";
             this.ResumeLayout(false);
@@ -85,8 +85,8 @@
         }
 
         #endregion
-        private System.Windows.Forms.Button btnToApps;
-        private System.Windows.Forms.Button btnToContracts;
+        private System.Windows.Forms.Button btnToAppsAV;
+        private System.Windows.Forms.Button btnToContractsAV;
         private System.Windows.Forms.Button btnToPersonnelDB;
     }
 }
