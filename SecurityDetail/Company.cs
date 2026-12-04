@@ -15,54 +15,54 @@ namespace SecurityDetail
 
         public Company(String name, String contact, String description, String location)
         {
-            this.companyName = name;
-            this.companyContact = contact;
-            this.companyDescription = description;
-            this.companyLocation = location;
+            this.name = name;
+            this.contact = contact;
+            this.description = description;
+            this.location = location;
         }
 
         public String CompanyName
         {
             get
             {
-                return this.companyName;
+                return this.name;
             }
             set
             {
-                this.companyName = value;
+                this.name = value;
             }
         }
         public String CompanyContact
         {
             get
             {
-                return this.companyContact;
+                return this.contact;
             }
             set
             {
-                this.companyContact = value;
+                this.contact = value;
             }
         }
         public String CompanyDescription
         {
             get
             {
-                return this.companyDescription;
+                return this.description;
             }
             set
             {
-                this.companyDescription = value;
+                this.description = value;
             }
         }
         public String CompanyLocation
         {
             get
             {
-                return this.CompanyLocation;
+                return this.location;
             }
             set
             {
-                this.companyDescription = value;
+                this.location = value;
             }
         }
     }

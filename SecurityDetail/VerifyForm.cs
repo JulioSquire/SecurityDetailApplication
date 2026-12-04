@@ -6,12 +6,6 @@ using System.Threading.Tasks;
 
 namespace SecurityDetail
 {
-    public partial class VerifyForm : Form
-    {
-        private const List<Account> authenticationCodes (Account.Role)  {
-
-    }
-
     public VerifyForm()
         {
             InitializeComponent();

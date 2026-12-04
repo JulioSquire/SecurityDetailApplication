@@ -8,13 +8,38 @@ namespace SecurityDetail
 {
     public class Account
     {
-        public enum Role { Admin, Client, Personnel };
+        public enum Roles { Admin, Client, Personnel, Void };
 
-        private String Username;
-        private String Password;
-        private Role roles;
-    }
-    internal class Account
-    {
+        private String username;
+        private String password;
+        private Roles role;
+
+        public Account() 
+        {
+            this.role = Roles.Void;
+        }
+
+        public Account(String username, String password, Roles role) 
+        {
+            this.username = username;
+            this.password = password;
+            this.role = role;
+        }
+
+        public String Username 
+        {
+            get { return this.username;  }
+            set { this.username = value; }
+        }
+        public String Password 
+        {
+            get { return this.password; }
+            set { this.password = value; }
+        }
+        public Roles AccountRole
+        {
+            get { return this.role;  } 
+            set { this.role = value; }
+        }
     }
 }
