@@ -1,3 +1,9 @@
 <Solution>
-  <Project Path="SecurityDetail/SecurityDetail.csproj" Id="967837dd-d604-45a3-872b-6cd707e89cc9" />
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="SecurityDetail/SecurityDetail.csproj" Id="967837dd-d604-45a3-872b-6cd707e89cc9">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
 </Solution>

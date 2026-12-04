@@ -316,6 +316,7 @@
             this.btnSubmitApp.TabIndex = 8;
             this.btnSubmitApp.Text = "Submit Application";
             this.btnSubmitApp.UseVisualStyleBackColor = false;
+            this.btnSubmitApp.Click += new System.EventHandler(this.btnSubmitApp_Click);
             // 
             // frmApplication
             // 
